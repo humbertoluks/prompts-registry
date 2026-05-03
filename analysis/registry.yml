@@ -1,0 +1,13 @@
+prompts:
+  agents:
+    - id: "component-deep-analyzer"
+      version: "1.0.0"
+      description: "Agente para análise profunda e engenharia reversa de componentes de software"
+      path: "agents/component-analyzer/v1.0.0/component-deep-analyzer.md"
+      model: "gpt-4-turbo"
+
+    - id: "claude-agent-audit"
+      version: "1.0.0"
+      description: "Auditoria técnica de sistemas multi-agente e workflow-state"
+      path: "agents/system-audit/v1.0.0/claude-code-agent-audit-template.md"
+      model: "claude-3.5-sonnet"
